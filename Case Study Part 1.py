@@ -1,9 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-Created on Fri Dec  4 07:10:21 2026
-
-@author: navjo
-"""
 
 import pandas as pd
 import matplotlib.pyplot as plt
